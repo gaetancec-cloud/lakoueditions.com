@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Publier votre livre · Lakou Éditions</title>
+<meta name="description" content="Un manuscrit, un recueil, un livre pour enfants, un livre-jeu ? Lakou Éditions vous accompagne du fichier Word au livre imprimé, vendu sur Amazon dans le monde entier.">
+<meta property="og:title" content="Publier votre livre · Lakou Éditions">
+<meta property="og:description" content="Un manuscrit, un recueil, un livre pour enfants, un livre-jeu ? Lakou Éditions vous accompagne du fichier Word au livre imprimé, vendu sur Amazon dans le monde entier.">
+
+<link rel="alternate" hreflang="fr" href="https://lakoueditions.com/publier.html"><link rel="alternate" hreflang="en" href="https://lakoueditions.com/en/publish.html"><link rel="alternate" hreflang="es" href="https://lakoueditions.com/es/publicar.html">
+<link rel="icon" href="img/favicon.png">
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body class="lagon">
+<header class="entete">
+  <a class="marque" href="index.html"><img src="img/logo.png" alt="Lakou Éditions" width="210" height="27"></a>
+  <nav class="menu"><a href="index.html#livres">Les livres</a><a href="auteurs.html">Les auteurs</a><a href="boutique.html">Boutique</a><a href="publier.html">Publier chez nous</a><a href="contact.html">Contact</a></nav>
+  <div class="outils"><div class="langues"><a href="publier.html" hreflang="fr" class="actif" aria-current="true">FR</a><a href="en/publish.html" hreflang="en">EN</a><a href="es/publicar.html" hreflang="es">ES</a></div><a class="panier" href="boutique.html" aria-label="Panier"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M3 4h2l2.4 10.2a1 1 0 0 0 1 .8h8.9a1 1 0 0 0 1-.8L20 7H6.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9" cy="19" r="1.5" fill="currentColor"/><circle cx="17" cy="19" r="1.5" fill="currentColor"/></svg><span id="nb-panier" hidden>0</span></a></div>
+</header>
+<img class="palme palme-g" src="img/palme.svg" alt="" aria-hidden="true"><img class="palme palme-d" src="img/palme.svg" alt="" aria-hidden="true">
+<main>
+
+<section class="publier">
+  <h1 class="titre-page">Publier votre livre</h1>
+  <p class="intro">Un manuscrit, un recueil, un livre pour enfants, un livre-jeu ? Lakou Éditions vous accompagne du fichier Word au livre imprimé, vendu sur Amazon dans le monde entier.</p>
+  <h2>Comment ça se passe</h2>
+  <ol class="etapes"><li><span class="num">1</span><h3>Vous envoyez</h3><p>Votre texte et quelques mots sur votre projet. Nous lisons tout.</p></li><li><span class="num">2</span><h3>Nous chiffrons</h3><p>Un devis clair, poste par poste, sous une semaine.</p></li><li><span class="num">3</span><h3>Nous fabriquons</h3><p>Correction, mise en page, couverture, traduction si vous le souhaitez.</p></li><li><span class="num">4</span><h3>Votre livre paraît</h3><p>En broché et en Kindle sur Amazon, avec sa page sur ce site et sa place dans nos publications.</p></li></ol>
+  <h2>Deux formules</h2>
+  <div class="formules"><div class="formule"><p class="genre">Pour tous les projets · contrat à compte d&#x27;auteur</p><h3>Publication accompagnée</h3><ul><li>Vous choisissez les prestations, sur devis</li><li>Le livre paraît sous la marque Lakou Éditions</li><li>Vous gardez vos droits d&#x27;auteur</li><li>Sur chaque vente Amazon : 70 % des redevances pour vous, 30 % pour la maison</li><li>Contrat de 3 ans, renouvelable</li></ul></div><div class="formule"><p class="genre">Sur sélection</p><h3>Contrat d&#x27;édition</h3><ul><li>La maison prend tous les frais à sa charge</li><li>Vous ne payez rien</li><li>Droits d&#x27;auteur : 10 % du prix public hors taxe sur le papier, 25 % des recettes nettes sur le numérique</li><li>Relevé de vos ventes une fois par an</li><li>Réservé aux textes que nous choisissons de porter</li></ul></div></div>
+  <p class="centre"><a href="conditions-edition.html">Lire nos conditions d&#x27;édition →</a></p>
+
+  <div class="devis-zone">
+    <form id="devis" class="formulaire devis">
+      <h2>Estimez votre devis</h2>
+      <p class="petit">Une première idée du prix, en deux minutes. Le devis définitif suit la lecture de votre texte.</p>
+      <label>Type de livre<select name="type"><option value="texte">Texte (roman, récit, poésie, essai)</option><option value="illustre">Illustré (album, livre pour enfants)</option><option value="jeux">Livre-jeu (grilles, énigmes)</option></select></label>
+      <div class="deux">
+        <label>Nombre de mots<input name="mots" type="number" min="1000" step="500" value="25000"><small>Word l&#x27;indique en bas à gauche. Une page = 250 mots.</small></label>
+        <label>Format<select name="format"><option value="poche">Poche (11 × 18 cm)</option><option value="a5">A5 (14,8 × 21 cm)</option><option value="6x9">15,2 × 22,9 cm</option><option value="carre">Carré (21 × 21 cm)</option><option value="a4">Grand format (21,6 × 27,9 cm)</option></select></label>
+      </div>
+      <fieldset><legend>Prestations</legend>
+        <label class="case"><input type="checkbox" name="correction" checked> Correction (orthographe, grammaire, typographie)</label>
+        <label class="case"><input type="checkbox" name="mise_en_page" checked> Mise en page du livre papier</label>
+        <label class="case"><input type="checkbox" name="ebook"> Version Kindle (ebook)</label>
+        <label>Couverture<select name="couverture"><option value="creation">Création complète</option><option value="adaptation">À partir de votre illustration</option><option value="aucune">J&#x27;ai déjà ma couverture</option></select></label>
+        <div class="trad">Traduction :
+          <label class="case"><input type="checkbox" name="trad_en"> en anglais</label>
+          <label class="case"><input type="checkbox" name="trad_es"> en espagnol</label></div>
+        <label class="case"><input type="checkbox" name="publication" checked> Mise en vente sur Amazon (fiche, mots-clés, catégories, page de présentation)</label>
+      </fieldset>
+    </form>
+    <aside class="estimation" aria-live="polite">
+      <h3>Estimation</h3>
+      <div id="devis-lignes"></div>
+      <p class="total-devis" id="devis-total"></p>
+      <p class="petit">Prix indicatifs. Le devis définitif est établi après lecture.</p>
+    </aside>
+  </div>
+
+  <form id="projet" class="formulaire projet">
+    <h2>Envoyez votre projet</h2>
+    <div class="deux">
+      <label>Votre nom<input name="nom" required autocomplete="name"></label>
+      <label>Votre e-mail<input name="email" type="email" required autocomplete="email"></label>
+    </div>
+    <div class="deux">
+      <label>Titre du livre<input name="titre"></label>
+      <label>Langue du texte<select name="langue"><option value="fr" selected>Français</option><option value="en">English</option><option value="es">Español</option></select></label>
+    </div>
+    <label>Quelques mots sur votre projet<textarea name="message" rows="5"></textarea></label>
+    <label>Votre manuscrit (Word, PDF ou OpenOffice, 10 Mo au plus)<input name="fichier" type="file" accept=".doc,.docx,.pdf,.odt,.rtf,.txt"></label>
+    <p class="petit">Votre texte reste votre propriété. Il n&#x27;est lu que pour établir le devis, et supprimé si vous ne donnez pas suite.</p>
+    <button class="bouton plein grand" type="submit">Envoyer ma demande</button>
+    <p class="message" role="status" hidden></p>
+  </form>
+</section>
+</main>
+<footer class="pied">
+  <svg class="vague" viewBox="0 0 1200 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 38 C 200 12, 400 62, 600 38 S 1000 12, 1200 38 L1200 70 L0 70 Z" fill="#cfeae6"/><path d="M0 54 C 250 36, 450 70, 700 52 S 1050 40, 1200 56 L1200 70 L0 70 Z" fill="#a9dcd5"/></svg>
+  <div class="pied-corps">
+    <img class="cour-pied" src="img/AVATAR-LAKOUEDITIONS-1080.png" alt="" width="40" height="40">
+    <p class="mention">En tant que Partenaire Amazon, je réalise un bénéfice sur les achats remplissant les conditions requises.</p>
+    <p>© Lakou Éditions · <a href="mentions-legales.html">Mentions légales</a> · <a href="cgv.html">Conditions de vente</a> · <a href="conditions-edition.html">Conditions d&#x27;édition</a> · <a href="retractation.html">Me rétracter</a> · <a href="contact.html">Contact</a></p>
+    
+  </div>
+</footer>
+<script>window.LAKOU = {"lang": "fr", "locale": "fr-FR", "produits": [{"id": "leonard-fr", "titre": "Les Dossiers Léonard", "detail": "Broché, français", "prix": 11.9, "image": "img/couverture-dossiers-leonard.jpg", "lien": "https://buy.stripe.com/28E7sK1Aw2gH9TC0pBcwg00"}, {"id": "mister-lord-fr", "titre": "Mister Lord", "detail": "Broché, français", "prix": 10.54, "image": "img/couverture-mister-lord.jpg", "lien": "https://buy.stripe.com/3cI14ma721cD7Lu1tFcwg01"}], "port": {"seuil": 35, "moins": 3.0, "plus": 3.0}, "paiement_branche": true, "envoi_branche": false, "lien_panier": "https://buy.stripe.com/8x2eVcfrm6wX3vea0bcwg02", "zones": {"france": {"port": null, "max_par_titre": null, "lien": null}, "outremer": {"port": 7.0, "max_par_titre": 2, "lien": "https://buy.stripe.com/9B65kC3IEdZp9TCegrcwg03"}, "etranger": {"port": 13.0, "max_par_titre": 1, "lien": "https://buy.stripe.com/eVq28q1Aw4oPfdW6NZcwg04"}}, "tarifs": {"mots_par_page": 250, "correction_par_page": 1.5, "mise_en_page_forfait": 150, "mise_en_page_pages_incluses": 120, "mise_en_page_par_page_en_plus": 0.8, "coefficient_illustre": 1.6, "ebook": 80, "couverture_creation": 190, "couverture_adaptation": 90, "traduction_par_page": 9, "publication_amazon": 120, "part_auteur_accompagnee": 70, "part_lakou_accompagnee": 30, "droits_papier_edition": 10, "droits_numerique_edition": 25}, "t": {"titre": "Boutique", "intro": "Les livres de la maison, envoyés depuis la France : en métropole, en outre-mer et à l'étranger.", "vide": "Votre panier est vide.", "article": "Livre", "quantite": "Quantité", "prix": "Prix", "retirer": "Retirer", "sous_total": "Sous-total", "port": "Livraison en France", "total": "Total", "port_note": "Livraison par commande : {france} en France métropolitaine, {outremer} en outre-mer, {etranger} à l'étranger.", "zone": "Livrer en", "zone_france": "France métropolitaine", "zone_outremer": "Outre-mer (Antilles, Guyane, Réunion, Mayotte…)", "zone_etranger": "Autre pays", "port_outremer": "Livraison en outre-mer", "port_etranger": "Livraison à l'étranger", "trop": "Pour cette destination, {n} exemplaire(s) par titre au plus. Pour davantage, écrivez-nous, ou commandez sur Amazon.", "adresse": "Adresse de livraison", "nom": "Nom et prénom", "email": "E-mail", "rue": "Adresse", "cp": "Code postal", "ville": "Ville", "tel": "Téléphone (pour le livreur)", "accepte": "J'ai lu et j'accepte les conditions générales de vente.", "payer": "Payer", "stripe_note": "Vous serez conduit sur la page de paiement sécurisée de Stripe. Vous y donnez votre adresse et vous vérifiez les quantités. Hors de l'Union européenne, les droits de douane éventuels restent à la charge du destinataire.", "redirection": "Ouverture de la page de paiement sécurisée…", "apercu": "Aperçu : le paiement n'est pas encore branché. Rien n'a été envoyé ni débité.", "continuer": "Continuer mes achats", "tva": "Prix publics fixés par l'éditeur.", "ajoute": "Ajouté ✓", "apercu_paiement": "Aperçu : le paiement n'est pas encore branché. Rien n'a été envoyé ni débité.", "apercu_envoi": "Aperçu : l'envoi n'est pas encore branché. Rien n'a été envoyé.", "pages": "pages environ", "jeux_devis": "Livre-jeu : la mise en page se chiffre après lecture.", "s_correction": "Correction (orthographe, grammaire, typographie)", "s_mise_en_page": "Mise en page du livre papier", "s_ebook": "Version Kindle (ebook)", "s_couverture": "Couverture", "s_traduction": "Traduction", "s_trad_en": "en anglais", "s_trad_es": "en espagnol", "s_publication": "Mise en vente sur Amazon (fiche, mots-clés, catégories, page de présentation)", "estimation": "Estimation"}};</script>
+<script src="js/lakou.js" defer></script>
+</body>
+</html>
