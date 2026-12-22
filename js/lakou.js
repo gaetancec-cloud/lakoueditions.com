@@ -180,64 +180,6 @@
     });
   }
 
-  /* ---------- page Publier : le devis ---------- */
-  /* Nombre de mots par page selon le format, autour de 250 pour l'A5 (PROPOSITION). */
-  var FACTEUR_FORMAT = { poche: 0.8, a5: 1, "6x9": 1.15, carre: 1.1, a4: 1.6 };
-  var devis = document.getElementById("devis");
-  function calculerDevis() {
-    var f = devis.elements, tf = L.tarifs, lignes = [];
-    var mots = Math.max(0, parseInt(f.mots.value, 10) || 0);
-    var parPage = tf.mots_par_page * (FACTEUR_FORMAT[f.format.value] || 1);
-    var pages = Math.max(1, Math.ceil(mots / parPage));
-    var type = f.type.value;
-    if (f.correction.checked) lignes.push([T.s_correction, pages * tf.correction_par_page]);
-    if (f.mise_en_page.checked) {
-      if (type === "jeux") lignes.push([T.s_mise_en_page, null]);
-      else {
-        var mep = tf.mise_en_page_forfait + Math.max(0, pages - tf.mise_en_page_pages_incluses) * tf.mise_en_page_par_page_en_plus;
-        if (type === "illustre") mep *= tf.coefficient_illustre;
-        lignes.push([T.s_mise_en_page, mep]);
-      }
-    }
-    if (f.ebook.checked) lignes.push([T.s_ebook, tf.ebook]);
-    if (f.couverture.value === "creation") lignes.push([T.s_couverture, tf.couverture_creation]);
-    if (f.couverture.value === "adaptation") lignes.push([T.s_couverture, tf.couverture_adaptation]);
-    if (f.trad_en.checked) lignes.push([T.s_traduction + " " + T.s_trad_en, pages * tf.traduction_par_page]);
-    if (f.trad_es.checked) lignes.push([T.s_traduction + " " + T.s_trad_es, pages * tf.traduction_par_page]);
-    if (f.publication.checked) lignes.push([T.s_publication, tf.publication_amazon]);
-
-    var zone = document.getElementById("devis-lignes");
-    zone.innerHTML = "";
-    var info = el("div"); info.appendChild(el("span", null, "≈ " + pages + " " + T.pages)); info.appendChild(el("span", null, ""));
-    zone.appendChild(info);
-    var total = 0, note = false;
-    lignes.forEach(function (l) {
-      var d = el("div");
-      d.appendChild(el("span", null, l[0]));
-      d.appendChild(el("span", null, l[1] == null ? "—" : argent(Math.round(l[1]))));
-      zone.appendChild(d);
-      if (l[1] == null) note = true; else total += Math.round(l[1]);
-    });
-    document.getElementById("devis-total").textContent = argent(total);
-    if (note) zone.appendChild(el("p", "petit", T.jeux_devis));
-  }
-  if (devis && L.tarifs) {
-    devis.addEventListener("input", calculerDevis);
-    devis.addEventListener("change", calculerDevis);
-    devis.addEventListener("submit", function (ev) { ev.preventDefault(); });
-    calculerDevis();
-  }
-
-  var projet = document.getElementById("projet");
-  if (projet) {
-    projet.addEventListener("submit", function (ev) {
-      ev.preventDefault();
-      if (!projet.checkValidity()) { projet.reportValidity(); return; }
-      if (!L.envoi_branche) { message(projet, T.apercu_envoi); return; }
-      /* Branchement du formulaire d'envoi (Tally ou autre) : à écrire après son choix. */
-    });
-  }
-
   var retr = document.getElementById("retractation");
   if (retr) {
     retr.addEventListener("submit", function (ev) {

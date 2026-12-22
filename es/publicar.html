@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Publique su libro · Lakou Éditions</title>
-<meta name="description" content="¿Un manuscrito, un poemario, un libro infantil, un libro de juegos? Lakou Éditions le acompaña del archivo Word al libro impreso, vendido en Amazon en todo el mundo.">
+<meta name="description" content="Ha escrito un libro. Nosotros lo publicamos, a un precio fijo que se paga una sola vez.">
 <meta property="og:title" content="Publique su libro · Lakou Éditions">
-<meta property="og:description" content="¿Un manuscrito, un poemario, un libro infantil, un libro de juegos? Lakou Éditions le acompaña del archivo Word al libro impreso, vendido en Amazon en todo el mundo.">
+<meta property="og:description" content="Ha escrito un libro. Nosotros lo publicamos, a un precio fijo que se paga una sola vez.">
 
 <link rel="alternate" hreflang="fr" href="https://lakoueditions.com/publier.html"><link rel="alternate" hreflang="en" href="https://lakoueditions.com/en/publish.html"><link rel="alternate" hreflang="es" href="https://lakoueditions.com/es/publicar.html">
 <link rel="icon" href="../img/favicon.png">
@@ -24,57 +24,9 @@
 
 <section class="publier">
   <h1 class="titre-page">Publique su libro</h1>
-  <p class="intro">¿Un manuscrito, un poemario, un libro infantil, un libro de juegos? Lakou Éditions le acompaña del archivo Word al libro impreso, vendido en Amazon en todo el mundo.</p>
-  <h2>Cómo funciona</h2>
-  <ol class="etapes"><li><span class="num">1</span><h3>Usted envía</h3><p>Su texto y unas palabras sobre su proyecto. Lo leemos todo.</p></li><li><span class="num">2</span><h3>Presupuestamos</h3><p>Un presupuesto claro, partida por partida, en una semana.</p></li><li><span class="num">3</span><h3>Lo fabricamos</h3><p>Corrección, maquetación, cubierta y traducción si lo desea.</p></li><li><span class="num">4</span><h3>Su libro sale</h3><p>En tapa blanda y Kindle en Amazon, con su página en este sitio y su lugar en nuestras publicaciones.</p></li></ol>
-  <h2>Dos fórmulas</h2>
-  <div class="formules"><div class="formule"><p class="genre">Para todos los proyectos · contrato por cuenta del autor</p><h3>Publicación acompañada</h3><ul><li>Usted elige los servicios, con presupuesto</li><li>El libro se publica con el sello Lakou Éditions</li><li>Usted conserva sus derechos de autor</li><li>En cada venta en Amazon: 70 % de las regalías para usted, 30 % para la editorial</li><li>Contrato de 3 años, renovable</li></ul></div><div class="formule"><p class="genre">Por selección</p><h3>Contrato de edición</h3><ul><li>La editorial asume todos los gastos</li><li>Usted no paga nada</li><li>Derechos de autor: 10 % del precio de venta sin impuestos en papel, 25 % de los ingresos netos en digital</li><li>Un informe de ventas al año</li><li>Para los textos que decidimos defender</li></ul></div></div>
-  <p class="centre"><a href="condiciones-edicion.html">Leer nuestras condiciones de edición →</a></p>
-
-  <div class="devis-zone">
-    <form id="devis" class="formulaire devis">
-      <h2>Calcule su presupuesto</h2>
-      <p class="petit">Una primera idea del precio, en dos minutos. El presupuesto definitivo llega tras leer su texto.</p>
-      <label>Tipo de libro<select name="type"><option value="texte">Texto (novela, relato, poesía, ensayo)</option><option value="illustre">Ilustrado (álbum, libro infantil)</option><option value="jeux">Libro de juegos (sopas de letras, enigmas)</option></select></label>
-      <div class="deux">
-        <label>Número de palabras<input name="mots" type="number" min="1000" step="500" value="25000"><small>Word lo indica abajo a la izquierda. Una página = 250 palabras.</small></label>
-        <label>Formato<select name="format"><option value="poche">Bolsillo (11 × 18 cm)</option><option value="a5">A5 (14,8 × 21 cm)</option><option value="6x9">15,2 × 22,9 cm</option><option value="carre">Cuadrado (21 × 21 cm)</option><option value="a4">Gran formato (21,6 × 27,9 cm)</option></select></label>
-      </div>
-      <fieldset><legend>Servicios</legend>
-        <label class="case"><input type="checkbox" name="correction" checked> Corrección (ortografía, gramática, tipografía)</label>
-        <label class="case"><input type="checkbox" name="mise_en_page" checked> Maquetación del libro en papel</label>
-        <label class="case"><input type="checkbox" name="ebook"> Versión Kindle (ebook)</label>
-        <label>Cubierta<select name="couverture"><option value="creation">Diseño completo</option><option value="adaptation">A partir de su ilustración</option><option value="aucune">Ya tengo cubierta</option></select></label>
-        <div class="trad">Traducción :
-          <label class="case"><input type="checkbox" name="trad_en"> al inglés</label>
-          <label class="case"><input type="checkbox" name="trad_es"> al español</label></div>
-        <label class="case"><input type="checkbox" name="publication" checked> Puesta a la venta en Amazon (ficha, palabras clave, categorías, página A+)</label>
-      </fieldset>
-    </form>
-    <aside class="estimation" aria-live="polite">
-      <h3>Estimación</h3>
-      <div id="devis-lignes"></div>
-      <p class="total-devis" id="devis-total"></p>
-      <p class="petit">Precios orientativos. El presupuesto definitivo se hace tras la lectura.</p>
-    </aside>
-  </div>
-
-  <form id="projet" class="formulaire projet">
-    <h2>Envíe su proyecto</h2>
-    <div class="deux">
-      <label>Su nombre<input name="nom" required autocomplete="name"></label>
-      <label>Su correo<input name="email" type="email" required autocomplete="email"></label>
-    </div>
-    <div class="deux">
-      <label>Título del libro<input name="titre"></label>
-      <label>Idioma del texto<select name="langue"><option value="fr">Français</option><option value="en">English</option><option value="es" selected>Español</option></select></label>
-    </div>
-    <label>Unas palabras sobre su proyecto<textarea name="message" rows="5"></textarea></label>
-    <label>Su manuscrito (Word, PDF u OpenOffice, 10 MB como máximo)<input name="fichier" type="file" accept=".doc,.docx,.pdf,.odt,.rtf,.txt"></label>
-    <p class="petit">Su texto sigue siendo suyo. Solo se lee para preparar el presupuesto y se borra si no sigue adelante.</p>
-    <button class="bouton plein grand" type="submit">Enviar mi solicitud</button>
-    <p class="message" role="status" hidden></p>
-  </form>
+  <p class="intro">Ha escrito un libro. Nosotros lo publicamos, a un precio fijo que se paga una sola vez.</p>
+  <div class="question"><h2>Nuestros precios</h2><div class="packs"><div class="formule"><h3>Mi libro</h3><p class="prix-pack">750 €</p><p>Corrección, maquetación, cubierta y venta en Amazon.</p></div><div class="formule"><h3>Lanzamiento</h3><p class="prix-pack">1.490 €</p><p>El pack Mi libro, más 100 ejemplares entregados en su casa.</p></div><div class="formule"><h3>Internacional</h3><p class="prix-pack">2.865 €</p><p>El pack Lanzamiento, más la traducción a otro idioma. Con otros dos idiomas: 4.240 €.</p></div></div><p>Para un libro de unas 200 páginas. Entrega incluida en la Francia metropolitana.</p></div><details class="question"><summary>¿Vive en América?</summary><table class="prix-zones"><thead><tr><th scope="col"></th><th scope="col">EE. UU. y América Latina</th><th scope="col">Canadá</th></tr></thead><tbody><tr><th scope="row">Mi libro</th><td>790 USD</td><td>1.190 CAD</td></tr><tr><th scope="row">Lanzamiento</th><td>1.590 USD</td><td>2.290 CAD</td></tr><tr><th scope="row">Internacional, dos idiomas</th><td>3.090 USD</td><td>4.390 CAD</td></tr><tr><th scope="row">Internacional, tres idiomas</th><td>4.590 USD</td><td>6.490 CAD</td></tr></tbody></table><p>Fuera de la Francia metropolitana, la entrega de los 100 ejemplares se paga aparte. Le damos su precio antes de empezar.</p></details><div class="question"><h2>¿Cuánto gano?</h2><p>Usted vende sus ejemplares: se queda con todo.</p><p>Amazon vende su libro: repartimos las ganancias al 50 / 50, una vez descontados los gastos. Por un libro vendido a 14,90 €, usted recibe unos 2 €.</p></div><div class="question"><h2>¿El libro sigue siendo mío?</h2><p>Sí. Puede recuperarlo cuando quiera, avisándonos tres meses antes. Y si prefiere publicarlo usted mismo, le entregamos los archivos.</p><p><a href="condiciones-edicion.html">Leer nuestras condiciones de edición →</a></p></div><div class="question"><h2>¿Cuánto tiempo tarda?</h2><p>Unas dos semanas para la salida del libro. Los 100 ejemplares llegan unos dos meses después.</p></div><div class="question"><h2>¿Y para darlo a conocer?</h2><p>Hablamos de él en nuestras redes durante 6 meses. Está incluido.</p><p>Como opción: una campaña de publicidad en Amazon, 325 € todo incluido.</p></div><div class="question"><h2>¿Cómo empiezo?</h2><p>Envíenos su texto. Lo leemos y le respondemos en una semana, con un presupuesto claro.</p><p class="envoi"><a class="bouton plein grand" href="mailto:contact@lakoueditions.com?subject=Quiero%20publicar%20mi%20libro&amp;body=Hola%3A%0D%0A%0D%0AT%C3%ADtulo%20del%20libro%3A%20%0D%0AIdioma%20del%20texto%3A%20%0D%0AN%C3%BAmero%20de%20p%C3%A1ginas%3A%20%0D%0AUnas%20palabras%20sobre%20mi%20proyecto%3A%20%0D%0A%0D%0A%28Adjunto%20mi%20texto%20a%20este%20correo.%29%0D%0A">Enviar mi texto</a></p><p class="petit">Se abre su correo: adjunte su texto y envíelo. También puede escribirnos a <a href="mailto:contact@lakoueditions.com">contact@lakoueditions.com</a>.</p><p class="petit">Su texto sigue siendo suyo. Solo lo leemos para responderle, y lo borramos si no sigue adelante.</p></div>
+  <p class="petit centre">IVA no aplicable, artículo 293 B del Código General de Impuestos francés.</p>
 </section>
 </main>
 <footer class="pied">
@@ -86,7 +38,7 @@
     <p class="note-langue-legal">Las condiciones de venta y el aviso legal están redactados en francés.</p>
   </div>
 </footer>
-<script>window.LAKOU = {"lang": "es", "locale": "es-ES", "produits": [{"id": "leonard-fr", "titre": "Les Dossiers Léonard", "detail": "Tapa blanda, francés", "prix": 11.9, "image": "../img/couverture-dossiers-leonard.jpg", "lien": "https://buy.stripe.com/28E7sK1Aw2gH9TC0pBcwg00"}, {"id": "mister-lord-fr", "titre": "Mister Lord", "detail": "Tapa blanda, francés", "prix": 10.54, "image": "../img/couverture-mister-lord.jpg", "lien": "https://buy.stripe.com/3cI14ma721cD7Lu1tFcwg01"}], "port": {"seuil": 35, "moins": 3.0, "plus": 3.0}, "paiement_branche": true, "envoi_branche": false, "lien_panier": "https://buy.stripe.com/8x2eVcfrm6wX3vea0bcwg02", "zones": {"france": {"port": null, "max_par_titre": null, "lien": null}, "outremer": {"port": 7.0, "max_par_titre": 2, "lien": "https://buy.stripe.com/9B65kC3IEdZp9TCegrcwg03"}, "etranger": {"port": 13.0, "max_par_titre": 1, "lien": "https://buy.stripe.com/eVq28q1Aw4oPfdW6NZcwg04"}}, "tarifs": {"mots_par_page": 250, "correction_par_page": 1.5, "mise_en_page_forfait": 150, "mise_en_page_pages_incluses": 120, "mise_en_page_par_page_en_plus": 0.8, "coefficient_illustre": 1.6, "ebook": 80, "couverture_creation": 190, "couverture_adaptation": 90, "traduction_par_page": 9, "publication_amazon": 120, "part_auteur_accompagnee": 70, "part_lakou_accompagnee": 30, "droits_papier_edition": 10, "droits_numerique_edition": 25}, "t": {"titre": "Tienda", "intro": "Nuestros libros, enviados desde Francia: a Francia, a los territorios franceses de ultramar y al extranjero.", "vide": "Su carrito está vacío.", "article": "Libro", "quantite": "Cantidad", "prix": "Precio", "retirer": "Quitar", "sous_total": "Subtotal", "port": "Envío en Francia", "total": "Total", "port_note": "Envío por pedido: {france} a Francia metropolitana, {outremer} a los territorios franceses de ultramar, {etranger} a otros países.", "zone": "Enviar a", "zone_france": "Francia metropolitana", "zone_outremer": "Ultramar francés (Antillas, Guayana, Reunión, Mayotte…)", "zone_etranger": "Otro país", "port_outremer": "Envío a ultramar", "port_etranger": "Envío al extranjero", "trop": "Para este destino, {n} ejemplar(es) por título como máximo. Para más, escríbanos o pida en Amazon.", "adresse": "Dirección de entrega", "nom": "Nombre y apellidos", "email": "Correo electrónico", "rue": "Dirección", "cp": "Código postal", "ville": "Ciudad", "tel": "Teléfono (para el repartidor)", "accepte": "He leído y acepto las condiciones de venta.", "payer": "Pagar", "stripe_note": "Le llevaremos a la página de pago segura de Stripe, donde indicará su dirección y revisará las cantidades. Fuera de la Unión Europea, los posibles derechos de aduana corren a cargo del destinatario.", "redirection": "Abriendo la página de pago segura…", "apercu": "Vista previa: el pago aún no está conectado. No se ha enviado ni cobrado nada.", "continuer": "Seguir comprando", "tva": "Precios fijados por la editorial.", "ajoute": "Añadido ✓", "apercu_paiement": "Vista previa: el pago aún no está conectado. No se ha enviado ni cobrado nada.", "apercu_envoi": "Vista previa: el envío aún no está conectado. No se ha enviado nada.", "pages": "páginas aprox.", "jeux_devis": "Libro de juegos: la maquetación se presupuesta tras la lectura.", "s_correction": "Corrección (ortografía, gramática, tipografía)", "s_mise_en_page": "Maquetación del libro en papel", "s_ebook": "Versión Kindle (ebook)", "s_couverture": "Cubierta", "s_traduction": "Traducción", "s_trad_en": "al inglés", "s_trad_es": "al español", "s_publication": "Puesta a la venta en Amazon (ficha, palabras clave, categorías, página A+)", "estimation": "Estimación"}};</script>
+<script>window.LAKOU = {"lang": "es", "locale": "es-ES", "produits": [{"id": "leonard-fr", "titre": "Les Dossiers Léonard", "detail": "Tapa blanda, francés", "prix": 11.9, "image": "../img/couverture-dossiers-leonard.jpg", "lien": "https://buy.stripe.com/28E7sK1Aw2gH9TC0pBcwg00"}, {"id": "mister-lord-fr", "titre": "Mister Lord", "detail": "Tapa blanda, francés", "prix": 10.54, "image": "../img/couverture-mister-lord.jpg", "lien": "https://buy.stripe.com/3cI14ma721cD7Lu1tFcwg01"}], "port": {"seuil": 35, "moins": 3.0, "plus": 3.0}, "paiement_branche": true, "lien_panier": "https://buy.stripe.com/8x2eVcfrm6wX3vea0bcwg02", "zones": {"france": {"port": null, "max_par_titre": null, "lien": null}, "outremer": {"port": 7.0, "max_par_titre": 2, "lien": "https://buy.stripe.com/9B65kC3IEdZp9TCegrcwg03"}, "etranger": {"port": 13.0, "max_par_titre": 1, "lien": "https://buy.stripe.com/eVq28q1Aw4oPfdW6NZcwg04"}}, "t": {"titre": "Tienda", "intro": "Nuestros libros, enviados desde Francia: a Francia, a los territorios franceses de ultramar y al extranjero.", "vide": "Su carrito está vacío.", "article": "Libro", "quantite": "Cantidad", "prix": "Precio", "retirer": "Quitar", "sous_total": "Subtotal", "port": "Envío en Francia", "total": "Total", "port_note": "Envío por pedido: {france} a Francia metropolitana, {outremer} a los territorios franceses de ultramar, {etranger} a otros países.", "zone": "Enviar a", "zone_france": "Francia metropolitana", "zone_outremer": "Ultramar francés (Antillas, Guayana, Reunión, Mayotte…)", "zone_etranger": "Otro país", "port_outremer": "Envío a ultramar", "port_etranger": "Envío al extranjero", "trop": "Para este destino, {n} ejemplar(es) por título como máximo. Para más, escríbanos o pida en Amazon.", "adresse": "Dirección de entrega", "nom": "Nombre y apellidos", "email": "Correo electrónico", "rue": "Dirección", "cp": "Código postal", "ville": "Ciudad", "tel": "Teléfono (para el repartidor)", "accepte": "He leído y acepto las condiciones de venta.", "payer": "Pagar", "stripe_note": "Le llevaremos a la página de pago segura de Stripe, donde indicará su dirección y revisará las cantidades. Fuera de la Unión Europea, los posibles derechos de aduana corren a cargo del destinatario.", "redirection": "Abriendo la página de pago segura…", "apercu": "Vista previa: el pago aún no está conectado. No se ha enviado ni cobrado nada.", "continuer": "Seguir comprando", "tva": "Precios fijados por la editorial.", "ajoute": "Añadido ✓", "apercu_paiement": "Vista previa: el pago aún no está conectado. No se ha enviado ni cobrado nada."}};</script>
 <script src="../js/lakou.js" defer></script>
 </body>
 </html>
