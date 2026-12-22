@@ -258,3 +258,5 @@ details.question { padding-bottom: 20px; } details.question summary { cursor: po
 .prix-zones td { white-space: nowrap; } .prix-zones thead th { font-weight: bold; }
 @media (max-width: 600px) { .prix-zones th, .prix-zones td { padding: 9px 5px; font-size: 15px; } }
 @media (max-width: 900px) { .packs { grid-template-columns: 1fr; } .question { padding: 18px 18px 10px; } }
+.question .detail summary { cursor: pointer; color: var(--lagon-fonce); text-decoration: underline; padding: 6px 0; } .question .detail p { margin: 10px 0 0; }
+.question .contrat { margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--trait); } .bouton.contour { background: transparent; color: var(--lagon-fonce); border: 1.5px solid var(--lagon-fonce); } .bouton.contour:hover { background: var(--lagon-pale); color: var(--lagon-fonce); }
