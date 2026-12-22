@@ -260,3 +260,8 @@ details.question { padding-bottom: 20px; } details.question summary { cursor: po
 @media (max-width: 900px) { .packs { grid-template-columns: 1fr; } .question { padding: 18px 18px 10px; } }
 .question .detail summary { cursor: pointer; color: var(--lagon-fonce); text-decoration: underline; padding: 6px 0; } .question .detail p { margin: 10px 0 0; }
 .question .contrat { margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--trait); } .bouton.contour { background: transparent; color: var(--lagon-fonce); border: 1.5px solid var(--lagon-fonce); } .bouton.contour:hover { background: var(--lagon-pale); color: var(--lagon-fonce); }
+.options { margin: 12px 0 16px; }
+.options div { display: grid; grid-template-columns: 170px 1fr; gap: 4px 18px; padding: 11px 0; border-bottom: 1px solid var(--trait); }
+.options dt { font-weight: 600; color: var(--lagon-fonce); }
+.options dd { margin: 0; }
+@media (max-width: 600px) { .options div { grid-template-columns: 1fr; } }
