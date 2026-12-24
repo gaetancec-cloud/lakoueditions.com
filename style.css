@@ -112,6 +112,7 @@ body.sobre .bloc-achat, body.sobre .bloc-achat.chez-nous { background: #fafafa; 
 /* Boutique */
 .intro { text-align: center; max-width: 660px; margin: -8px auto 30px; color: var(--gris); font-size: 18px; }
 .produits { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; margin-bottom: 36px; }
+.produits.une-colonne { grid-template-columns: 1fr; max-width: 620px; margin-left: auto; margin-right: auto; }
 .produit { display: flex; gap: 18px; align-items: center; background: #fff; border: 1px solid var(--trait); border-radius: var(--rayon); padding: 18px; box-shadow: var(--ombre); }
 .produit img { width: 96px; border-radius: 3px; box-shadow: 0 5px 14px rgba(0,0,0,.18); }
 .produit h3 { margin: 0; font-size: 21px; }
