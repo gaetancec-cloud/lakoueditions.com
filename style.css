@@ -266,3 +266,23 @@ details.question { padding-bottom: 20px; } details.question summary { cursor: po
 .options dt { font-weight: 600; color: var(--lagon-fonce); }
 .options dd { margin: 0; }
 @media (max-width: 600px) { .options div { grid-template-columns: 1fr; } }
+
+/* Avis des clients (28/12/2026) ; --av : la couleur des etoiles */
+.av-etoiles i { font-style: normal; font-size: 1.15em; opacity: .28; }
+.av-etoiles i.plein { color: var(--av); opacity: 1; }
+.av-resume { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px; font-size: 1.1em; }
+.av-un { padding: 18px 0; border-top: 1px solid var(--trait); max-width: 68ch; }
+.av-texte { margin: 6px 0; white-space: pre-line; overflow-wrap: anywhere; }
+.av-pied { margin: 4px 0 0; font-size: .9em; opacity: .8; }
+.av-form { display: grid; gap: 20px; max-width: 560px; }
+.av-form fieldset { border: 0; margin: 0; padding: 0; }
+.av-form legend { padding: 0; }
+.av-form legend, .av-form label { font-weight: 600; }
+.av-form textarea, .av-form input { display: block; width: 100%; margin-top: 6px; padding: 12px; font: inherit; font-weight: 400; color: inherit; background: transparent; border: 1px solid currentColor; border-radius: 10px; }
+.av-choix { display: flex; flex-wrap: wrap; align-items: center; gap: 2px; }
+.av-choix button { width: 48px; height: 48px; padding: 0; border: 0; background: none; color: inherit; font-size: 34px; line-height: 1; opacity: .35; cursor: pointer; }
+.av-choix button.plein { color: var(--av); opacity: 1; }
+.av-mot { margin-left: 10px; }
+.av-alerte:empty { display: none; }
+.av-form [type=submit] { justify-self: start; }
+#avis-page, #avis-accueil { --av: var(--terre); }
