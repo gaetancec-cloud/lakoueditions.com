@@ -99,6 +99,16 @@ main { position: relative; z-index: 1; max-width: 1040px; margin: 0 auto; paddin
 .mention { font-size: 13px; color: var(--gris); }
 body.sobre .bloc-achat, body.sobre .bloc-achat.chez-nous { background: #fafafa; border-color: #e4e4e2; }
 
+/* Conte (Mateoria) : le ciel, le bleu nuit du titre et l'orange des papillons, pris dans les dessins de l'autrice */
+body.conte { background: linear-gradient(180deg, #cfeaf6 0, #eef8fc 480px, #fffaf1 1100px, var(--blanc) 1700px); }
+body.conte h1, body.conte h2, body.conte h3, .carte-conte h3 { color: #1b2a63; }
+body.conte .genre, .carte-conte .genre { color: #a8480f; }
+.carte-conte .pastilles li { background: #dff1f9; color: #1b2a63; }
+.dessins { margin: 44px 0 10px; }
+.dessins div { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; }
+.dessins img { width: 100%; height: auto; display: block; border-radius: 6px; box-shadow: 0 12px 30px rgba(27,42,99,.2); }
+.dessins figcaption { text-align: center; font-size: 14.5px; color: var(--gris); margin-top: 14px; }
+
 /* Auteurs */
 .auteur-bloc { display: grid; grid-template-columns: 200px 1fr; gap: 36px; background: #fff; border: 1px solid var(--trait); border-radius: var(--rayon); padding: 28px; margin-bottom: 28px; box-shadow: var(--ombre); }
 .portrait { width: 200px; height: 200px; object-fit: cover; border-radius: 50%; }
@@ -229,6 +239,7 @@ body.sobre .pied-corps { background: #f3f3f2; color: var(--gris); border-top: 1p
   .fiche { grid-template-columns: 1fr; gap: 24px; }
   .fiche-couv { max-width: 240px; margin: 0 auto; }
   .fiche-couv img { position: static; }
+  .dessins div { grid-template-columns: 1fr; gap: 18px; }
   .fiche h1 { font-size: 32px; }
   .auteur-bloc { grid-template-columns: 1fr; padding: 22px; gap: 18px; }
   .portrait { width: 150px; height: 150px; margin: 0 auto; display: block; }
