@@ -85,6 +85,9 @@ main { position: relative; z-index: 1; max-width: 1040px; margin: 0 auto; paddin
 .appel-publier .bouton { flex-shrink: 0; }
 
 /* Fiche livre */
+.film { margin: 22px auto 34px; text-align: center; }
+.film video { display: block; margin: 0 auto; height: min(78vh, 720px); width: auto; max-width: 100%; aspect-ratio: 9 / 16; border-radius: 10px; background: #cfeaf6; box-shadow: 0 14px 34px rgba(27,42,99,.25); }
+.film figcaption { margin-top: 12px; font-size: 15px; color: var(--gris); }
 .fiche { display: grid; grid-template-columns: 320px 1fr; gap: 48px; padding-top: 26px; }
 .fiche-couv img { width: 100%; border-radius: 4px; box-shadow: 0 14px 34px rgba(0,0,0,.2); position: sticky; top: 20px; }
 .fiche h1 { font-size: 42px; margin: 0; }
